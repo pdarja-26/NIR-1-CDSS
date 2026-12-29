@@ -1,0 +1,5 @@
+# Data files
+*.xlsx
+
+# Notebook backups
+*_backup.ipynb
